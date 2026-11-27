@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Unknown Lifeform Database</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>UNKNOWN LIFEFORM DATABASE</h1>
+        <p>Classified Biological Archive</p>
+    </header>
+
+    <main>
+
+        <h2>Discovered Entities</h2>
+
+        <!-- Searching -->
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search entities..."
+        >
+
+        <div class="creature-container">
+
+            <!-- Creature 1 -->
+            <div class="creature-card">
+
+                <div class="creature-image">
+                    ◉
+                </div>
+
+                <h3>THE WATCHER</h3>
+
+                <p>ENTITY-001</p>
+
+                <button class="detail-button" data-id="001">
+                    VIEW DETAILS
+                </button>
+
+            </div>
+
+
+            <!-- Creature 2 -->
+            <div class="creature-card">
+
+                <div class="creature-image">
+                    ⟁
+                </div>
+
+                <h3>MIRE WRAITH</h3>
+
+                <p>ENTITY-002</p>
+
+                <button class="detail-button" data-id="002">
+                    VIEW DETAILS
+                </button>
+
+            </div>
+
+
+            <!--Creature 3 -->
+            <div class="creature-card">
+
+                <div class="creature-image">
+                    ✣
+                </div>
+
+                <h3>SKYBORNE</h3>
+
+                <p>ENTITY-003</p>
+
+                <button class="detail-button" data-id="003">
+                    VIEW DETAILS
+                </button>
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <!-- information display -->
+    <div id="creatureModal" class="modal">
+
+        <div class="modal-content">
+
+            <button id="closeModal" class="close-button">
+                ✕
+            </button>
+
+            <p id="modalCode"></p>
+
+            <h2 id="modalTitle"></h2>
+
+            <p id="modalDescription"></p>
+
+            <div class="information">
+
+                <p>TYPE: <span id="modalType"></span></p>
+
+                <p>HABITAT: <span id="modalHabitat"></span></p>
+
+                <p>DANGER LEVEL: <span id="modalDanger"></span></p>
+
+                <p>STATUS: <span id="modalStatus"></span></p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <footer>
+        <p>UNKNOWN LIFEFORM DATABASE © 2026</p>
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
